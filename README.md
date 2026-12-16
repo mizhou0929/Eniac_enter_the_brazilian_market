@@ -26,6 +26,6 @@ Eniac is a European e-commerce company. Its catalogue is 100% tech products, mos
 
 ## Results and Recommendations
 
-Full results, charts and the final recommendation are in the presentation in the `presentation/` folder.
+Full results, charts and the final recommendation are in the presentation.
 
 ## Repository Structure
