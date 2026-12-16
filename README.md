@@ -1,4 +1,3 @@
-# Eniac_enter_the_brazilian_market
 # Eniac Brazil Market Entry Analysis
 
 A MySQL and Tableau case study evaluating whether Magist is the right partner for Eniac's expansion into the Brazilian e-commerce market.
