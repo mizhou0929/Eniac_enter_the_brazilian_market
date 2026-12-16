@@ -28,7 +28,7 @@ Eniac is a European e-commerce company. Its catalogue is 100% tech products, mos
 Full results, charts and the final recommendation are in the presentation in the `presentation/` folder.
 
 ## Repository Structure
-├── sql/            # MySQL queries
-├── tableau/        # Tableau workbook 
-├── presentation/   # Final slides
-└── README.md
+-sql/            # MySQL queries
+-tableau/        # Tableau workbook 
+-presentation/   # Final slides
+-README.md
